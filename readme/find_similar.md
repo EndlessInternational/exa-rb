@@ -9,7 +9,7 @@ request = Exa::FindSimilarRequest.new( api_key: ENV[ 'EXA_API_KEY' ] )
 response = request.submit( 'https://www.ruby-lang.org/en/' )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
   end
@@ -204,7 +204,7 @@ end
 response = Exa.find_similar( 'https://rubyonrails.org/', options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts "#{ result.title } - #{ result.url }"
   end
 end
@@ -224,7 +224,7 @@ end
 response = Exa.find_similar( 'https://www.ruby-lang.org/en/', options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts "=" * 60
     puts result.title
     puts result.url

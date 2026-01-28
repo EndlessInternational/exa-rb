@@ -9,7 +9,7 @@ Exa.api_key ENV[ 'EXA_API_KEY' ]
 
 response = Exa.search( 'best practices for Ruby API design' )
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
   end
@@ -81,7 +81,7 @@ Exa.api_key ENV[ 'EXA_API_KEY' ]
 
 response = Exa.search( 'machine learning tutorials' )
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
   end
@@ -126,7 +126,7 @@ end
 response = Exa.search( 'Ruby dependency injection patterns', options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
     puts result.summary
@@ -152,7 +152,7 @@ end
 response = Exa.find_similar( 'https://www.ruby-lang.org/en/', options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
     puts result.summary
@@ -212,7 +212,7 @@ end
 response = Exa.contents( urls, options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.text
   end
@@ -232,7 +232,7 @@ response = Exa.search( query, options )
 
 if response.success?
   result = response.result
-  result.results.each do | item |
+  result.each do | item |
     puts item.title
   end
 else

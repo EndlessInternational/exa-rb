@@ -9,7 +9,7 @@ request = Exa::SearchRequest.new( api_key: ENV[ 'EXA_API_KEY' ] )
 response = request.submit( 'Ruby web frameworks' )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
   end
@@ -249,8 +249,8 @@ response = Exa.search( query, options )
 
 if response.success?
   result = response.result
-  puts "Found #{ result.results.length } results"
-  result.results.each do | item |
+  puts "Found #{ result.count } results"
+  result.each do | item |
     puts "#{ item.title } - #{ item.url }"
   end
 end
@@ -268,7 +268,7 @@ Exa.api_key ENV[ 'EXA_API_KEY' ]
 response = Exa.search( 'Ruby metaprogramming techniques' )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.url
     puts
@@ -292,7 +292,7 @@ end
 response = Exa.search( 'Ruby design patterns', options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts "=" * 60
     puts result.title
     puts result.url

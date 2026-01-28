@@ -11,7 +11,7 @@ urls = [ 'https://example.com/page1', 'https://example.com/page2' ]
 response = request.submit( urls )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.text
   end
@@ -167,8 +167,8 @@ response = Exa.contents( urls, options )
 
 if response.success?
   result = response.result
-  puts "Retrieved #{ result.results.length } pages"
-  result.results.each do | item |
+  puts "Retrieved #{ result.count } pages"
+  result.each do | item |
     puts "#{ item.title }: #{ item.text[ 0, 100 ] }..."
   end
 end
@@ -191,7 +191,7 @@ urls = [
 response = Exa.contents( urls )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.text[ 0, 500 ]
     puts
@@ -213,7 +213,7 @@ end
 response = Exa.contents( urls, options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts "=" * 60
     puts result.title
     puts "-" * 60
@@ -237,7 +237,7 @@ end
 response = Exa.contents( urls, options )
 
 if response.success?
-  response.result.results.each do | result |
+  response.result.each do | result |
     puts result.title
     puts result.summary
     puts
@@ -269,7 +269,7 @@ search_response = Exa.search( 'Ruby concurrency patterns', {
 
 if search_response.success?
   # Extract URLs from search results
-  urls = search_response.result.results.map( &:url )
+  urls = search_response.result.map( &:url )
 
   # Fetch full content for those URLs
   contents_options = Exa::ContentsOptions.build do
@@ -280,7 +280,7 @@ if search_response.success?
   contents_response = Exa.contents( urls, contents_options )
 
   if contents_response.success?
-    contents_response.result.results.each do | result |
+    contents_response.result.each do | result |
       puts result.title
       puts result.summary
       puts

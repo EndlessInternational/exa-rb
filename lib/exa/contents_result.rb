@@ -1,3 +1,5 @@
+require 'forwardable'
+
 module Exa
 
   ContentsResultItemSchema = DynamicSchema::Struct.define do
@@ -22,6 +24,11 @@ module Exa
   end
 
   class ContentsResult < ContentsResultSchema
+    extend Forwardable
+    include Enumerable
+
+    def_delegators :results, :each, :[], :count, :size, :length, :first, :last, :empty?
+
     def success?
       true
     end

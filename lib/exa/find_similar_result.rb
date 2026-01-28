@@ -1,3 +1,5 @@
+require 'forwardable'
+
 module Exa
 
   FindSimilarResultItemSchema = DynamicSchema::Struct.define do
@@ -24,6 +26,11 @@ module Exa
   end
 
   class FindSimilarResult < FindSimilarResultSchema
+    extend Forwardable
+    include Enumerable
+
+    def_delegators :results, :each, :[], :count, :size, :length, :first, :last, :empty?
+
     def success?
       true
     end
