@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2025-01-28
+
+### Added
+
+- Shim file (`lib/exa-rb.rb`) for automatic Bundler require support
+
+## [1.1.0] - 2025-01-28
+
+### Added
+
+- Enumerable forwarding on result classes (`SearchResult`, `ContentsResult`, `FindSimilarResult`)
+- Results can now be iterated directly: `response.result.each`, `response.result.count`, `response.result.first`, etc.
+- Full `Enumerable` support via delegated `each` method (`map`, `select`, `find`, etc.)
+
 ## [1.0.0] - 2025-01-27
 
 ### Added
