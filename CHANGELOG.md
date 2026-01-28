@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2025-01-27
+
+### Added
+
+- Initial release
+- Command-line interface (`exa` command) with search, answer, and similar commands
+- Search endpoint (`Exa.search`) with neural and keyword search support
+- Contents endpoint (`Exa.contents`) for retrieving page content from URLs
+- Find Similar endpoint (`Exa.find_similar`) for finding pages similar to a URL
+- Answer endpoint (`Exa.answer`) for AI-generated answers with citations
+- Support for text, highlights, and summary content retrieval
+- Domain filtering (include/exclude)
+- Date filtering (published and crawl dates)
+- Category filtering (research_paper, news, github, etc.)
+- Livecrawl options for fresh content
+- VCR-based test suite

@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":3,\"category\":\"github\",\"query\":\"ruby http client\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:51 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "422"
+          ],
+          "x-ratelimit-reset": [
+            "1769573271"
+          ],
+          "etag": [
+            "W/\"2b5-0sLsJqU6yvVj2l5HlVLfPZCyN84\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5yBhWNJZ2vptmDd9HYbVkg8jKIAr7R2H6%2BPA7xYwWbcHz8PywFFVTZr66lYsVym9udOT2pjIkXfGEhJoR3ww3gyMpWuJQas%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"27d361873b3a89bfa86d85696ed74ffb\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://github.com/httprb/http\",\"title\":\"httprb/http: HTTP (The Gem! a.k.a. http.rb) - a fast Ruby ...\",\"url\":\"https://github.com/httprb/http\",\"author\":null},{\"id\":\"https://github.com/lostisland/faraday\",\"title\":\"lostisland/faraday: Simple, but flexible HTTP client library ...\",\"url\":\"https://github.com/lostisland/faraday\",\"author\":null},{\"id\":\"https://github.com/rest-client/rest-client\",\"title\":\"Simple HTTP and REST client for Ruby, inspired by ...\",\"url\":\"https://github.com/rest-client/rest-client\",\"author\":null}],\"searchTime\":788.1,\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:51 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

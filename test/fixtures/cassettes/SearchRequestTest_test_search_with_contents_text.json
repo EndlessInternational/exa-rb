@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":2,\"contents\":{\"text\":{\"maxCharacters\":500}},\"query\":\"ruby programming\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:02 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "425"
+          ],
+          "x-ratelimit-reset": [
+            "1769573283"
+          ],
+          "etag": [
+            "W/\"63e-uiQVsI+EUBXjpP5oqk2Y0dp++Io\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jMDeREeCss6jSChz5PsiR6r2WZL6Q7eaOGN7wMzy4oWKQEEtPpeCIACIahoGqgC53uFu%2FXuGCQyT%2BRQJ%2FreSUrSC5uHelv7r%2Bg%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"2b8fed8ede2359679cc310d20d598e9f\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":null,\"text\":\"Ruby Programming Language\\n[![Ruby] Ruby] \\nEnglish(en)\\n[Български(bg)] [Deutsch(de)] [English(en)] [Español(es)] [Français(fr)] [Indonesia(id)] [Italiano(it)] [日本語(ja)] [한국어(ko)] [polski(pl)] [Português(pt)] [Русский(ru)] [Türkçe(tr)] [Українська(uk)] [Tiếng Việt(vi)] [简体中文(zh\\\\_cn)] [繁體中文(zh\\\\_tw)] \\n![Loading...] \\n0%\\n\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"title\":\"Ruby (programming language)\",\"url\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"author\":null,\"text\":\"Ruby (programming language) - Wikipedia\\n[Jump to content] \\n[![]![Wikipedia]![The Free Encyclopedia]] \\n[Search] \\nSearch\\n# Ruby (programming language)\\n74 languages\\n* [العربية] \\n* [Aragonés] \\n* [Asturianu] \\n* [Azərbaycanca] \\n* [تۆرکجه] \\n* [বাংলা] \\n* [Беларуская] \\n* [Български] \\n* [Bosanski] \\n* [Català] \\n* [Čeština] \\n* [Dansk] \\n* [Deutsch]\",\"image\":\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/1280px-Ruby_logo.svg.png\",\"favicon\":\"https://en.wikipedia.org/static/apple-touch/wikipedia.png\"}],\"searchTime\":1011.6,\"costDollars\":{\"total\":0.007,\"search\":{\"neural\":0.005},\"contents\":{\"text\":0.002}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:02 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

@@ -1,0 +1,135 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/contents",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"summary\":{\"query\":\"describe the main purpose\"},\"urls\":[\"https://www.ruby-lang.org/en/\",\"https://rubygems.org/\"]}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:50 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "50"
+          ],
+          "x-ratelimit-remaining": [
+            "44"
+          ],
+          "x-ratelimit-reset": [
+            "1769573269"
+          ],
+          "ratelimit-policy": [
+            "2000;w=1"
+          ],
+          "ratelimit-limit": [
+            "2000"
+          ],
+          "ratelimit-remaining": [
+            "1996"
+          ],
+          "ratelimit-reset": [
+            "1"
+          ],
+          "etag": [
+            "W/\"6fb-Oy9rVqAKLqsmjVJnfqHKa3vyAEs\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tGHgBTjDogiE3dp6%2BHR4%2Bk%2FtieOk%2Btgppi8ZC5DtZcLqSsVmcI616UAN9R6aP2TUYSfxvH58k8yGH%2F9%2FeRBjmJiggTCqrPZvCQ%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"3df88715de79cf7be5b2320ca0d37336\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":null,\"summary\":\"Ruby is a dynamic, open-source programming language designed for simplicity and productivity. Its main purpose is to make programming more enjoyable and efficient, allowing developers to write clean and readable code. Ruby emphasizes convention over configuration, enabling rapid development and a focus on developer happiness. The latest version, 4.0.1, is available for download, and users can experiment with Ruby through an interactive online platform. Overall, Ruby is well-suited for web development, particularly with the Ruby on Rails framework, and is favored for its elegant syntax and powerful features.\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://rubygems.org/\",\"title\":\"Find, install, and publish RubyGems.\",\"url\":\"https://rubygems.org/\",\"author\":null,\"summary\":\"The main purpose of RubyGems.org is to serve as a community host for RubyGems, allowing users to find, install, and publish Ruby libraries (gems). The site provides a platform for searching a vast collection of gems, facilitating easy installation and management of Ruby software packages. Additionally, it offers resources for developers to publish their own gems, contributing to the Ruby programming community.\",\"favicon\":\"http://rubygems.org/apple-touch-icons/apple-touch-icon.png\"}],\"statuses\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"status\":\"success\",\"source\":\"cached\"},{\"id\":\"https://rubygems.org/\",\"status\":\"success\",\"source\":\"cached\"}],\"costDollars\":{\"total\":0.002,\"contents\":{\"summary\":0.002}},\"searchTime\":2377.0277230000065}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:50 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

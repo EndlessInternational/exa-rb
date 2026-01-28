@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/findSimilar",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":3,\"contents\":{\"summary\":{\"query\":\"describe the programming language\"}},\"url\":\"https://www.ruby-lang.org/en/\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:18 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "449"
+          ],
+          "x-ratelimit-reset": [
+            "1769573296"
+          ],
+          "etag": [
+            "W/\"802-IB/w+FQf135JnuhBwDNOgi0ZPTY\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=C4LNYB%2B17XD0yJYOWux%2Bdy0CnF6GzamEKVU%2FeSR7QqjrA5L0ifIhFDTcIgI7LHQqRYlD6CiO%2FkqP9N3o6pLTkSW0%2BJfYmkE%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"5c963dfae7be70c9742e779e469d5daa\",\"results\":[{\"id\":\"https://www.ruby-lang.org/de/\",\"title\":\"Die Programmiersprache Ruby\",\"url\":\"https://www.ruby-lang.org/de/\",\"author\":null,\"score\":0.9555966854095459,\"summary\":\"Ruby is a dynamic, object-oriented programming language known for its simplicity and productivity. Created in 1995, it emphasizes human-friendly syntax, making it easy to read and write. The latest version is 4.0.1. Ruby supports multiple programming paradigms, including functional and imperative styles, and is widely used for web development, particularly with the Ruby on Rails framework. The language is designed to be intuitive, allowing developers to express their ideas clearly and efficiently. For those interested in trying Ruby, an interactive online environment is available on the official website.\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://www.ruby-lang.org/it/\",\"title\":\"Il linguaggio di programmazione Ruby\",\"url\":\"https://www.ruby-lang.org/it/\",\"author\":null,\"score\":0.954833447933197,\"summary\":\"Ruby is a dynamic, object-oriented programming language known for its simplicity and productivity. Created in 1995, it emphasizes human-friendly syntax, making it easy to read and write. The latest version is 4.0.1. Ruby supports multiple programming paradigms, including functional and imperative styles, and is particularly popular for web development, especially with the Ruby on Rails framework. The language's design focuses on developer happiness and efficiency, allowing programmers to express ideas in fewer lines of code. For hands-on experience, users can try Ruby online through interactive platforms. For more information, visit the official Ruby website [here](https://www.ruby-lang.org/it/).\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"}],\"costDollars\":{\"total\":0.007,\"search\":{\"neural\":0.005},\"contents\":{\"summary\":0.002}},\"searchTime\":3255.299934999988}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:18 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

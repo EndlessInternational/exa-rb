@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/findSimilar",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":3,\"url\":\"https://www.ruby-lang.org/en/\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:14 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "422"
+          ],
+          "x-ratelimit-reset": [
+            "1769573295"
+          ],
+          "etag": [
+            "W/\"1d3-QFlnQ3cLoOQI1U8W+ZgxgwtEEGg\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8IeWvplngAiPkggysTZHhnVY1zAeVzs5NANzIccliUlzC0%2FTKLh5wUKLpR%2BTIHNcdEDi5KpLyzK6v%2FatTb0uWpMj1pdfJVI%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"3ccf272226674c025ec30688c3888176\",\"results\":[{\"id\":\"https://www.ruby-lang.org/de/\",\"title\":\"Die Programmiersprache Ruby\",\"url\":\"https://www.ruby-lang.org/de/\",\"author\":null,\"score\":0.9555966854095459},{\"id\":\"https://www.ruby-lang.org/it/\",\"title\":\"Il linguaggio di programmazione Ruby\",\"url\":\"https://www.ruby-lang.org/it/\",\"author\":null,\"score\":0.954833447933197}],\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}},\"searchTime\":85.05229500308633}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:14 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

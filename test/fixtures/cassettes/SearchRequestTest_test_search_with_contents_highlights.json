@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":2,\"contents\":{\"highlights\":{\"numSentences\":2,\"highlightsPerUrl\":3}},\"query\":\"ruby metaprogramming\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:13 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "431"
+          ],
+          "x-ratelimit-reset": [
+            "1769573293"
+          ],
+          "etag": [
+            "W/\"960-pg7E/RFjclrDn65qViOQfbDHFVc\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DI6KoqoOck6bOj2KzsIdjMmSes7P1YVU0Iaabn5nauh1VX1yzdt3fHyivR4IJxzyraQewqujabBCdikUb7%2FD6ENWjtHmMEQ8xA%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"1138b10948f186323dd1aac8ae9941b7\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://www.randomizeblog.com/ruby-metaprogramming/\",\"title\":\"The Ultimate Guide to Ruby Metaprogramming\",\"url\":\"https://www.randomizeblog.com/ruby-metaprogramming/\",\"publishedDate\":\"2025-04-30T00:00:00.000Z\",\"author\":\"RandomizeBlog\",\"highlights\":[\"Ruby MetaProgrammingRuby Metaprogramming Visual Guide –Hooks, DSLs, Plugins, Reflection# Ruby MetaProgramming\\n1. Ruby Fundamentals for Metaprogramming\\nWhat is Metaprogramming\\nsend Method\\npublic\\\\_send Method\\ndefine\\\\_method Method\",\"cropped-cropped-cropped-cropped-cropped-cropped-finallogo \\n# The Ultimate Guide to Ruby Metaprogramming\\nBy creativemixone /April 30, 2025\",\"Module#ancestors\\ndefined?\\nMetaprogramming for Plugins and Engines\\n×## What is Metaprogramming\\n### 🧠Detailed Explanation\\n**Metaprogramming**is when your code can write or change other code while the program is running.\"],\"highlightScores\":[0.1787109375,0.08154296875,0.035400390625],\"image\":\"https://randomizeblog.com/wp-content/uploads/2024/10/cropped-cropped-cropped-cropped-cropped-cropped-finallogo.webp\",\"favicon\":\"https://i0.wp.com/www.randomizeblog.com/wp-content/uploads/2024/10/cropped-icon.webp?fit=32%2C32&ssl=1\"},{\"id\":\"https://oneruby.dev/ruby-metaprogramming-writing-code-that-writes-code-with-examples\",\"title\":\"Ruby Metaprogramming: Writing Code That Writes Code (With Examples)\",\"url\":\"https://oneruby.dev/ruby-metaprogramming-writing-code-that-writes-code-with-examples\",\"publishedDate\":\"2025-07-26T00:00:00.000Z\",\"author\":\"Alex Kholodniak\",\"highlights\":[\"## What Exactly Is Metaprogramming?\\n\\nMetaprogramming is code that manipulates code. In Ruby, this means your program can modify itself at runtime – creating methods, classes, and even changing existing behavior on the fly.\",\"Metaprogramming in Ruby isn’t magic – it’s just code that writes code. The key is knowing when to use it and when to keep things simple.\",\"Start with the basic techniques like `define_method` and `method_missing`. Once you’re comfortable with those, you can explore more advanced patterns like the ones we covered here.\"],\"highlightScores\":[0.23828125,0.173828125,0.0947265625],\"image\":\"https://oneruby.dev/wp-content/uploads/2025/07/logo.png\"}],\"searchTime\":1162.4,\"costDollars\":{\"total\":0.007,\"search\":{\"neural\":0.005},\"contents\":{\"highlights\":0.002}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:13 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

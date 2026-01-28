@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":2,\"contents\":{\"text\":{\"maxCharacters\":1000},\"summary\":{\"query\":\"brief overview\"}},\"query\":\"ruby testing frameworks\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:58 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "430"
+          ],
+          "x-ratelimit-reset": [
+            "1769573272"
+          ],
+          "etag": [
+            "W/\"110e-MhTsvyB3a8NeL3F+DYBTPaaMV0Q\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EKHD6XeYMstTi0W9Anfgx8I73uUaxHCsHT3KMLNSUVWNWzMJxLEeDceAQ6XWBVMESq1hsBtLp1KTEXLfbIK00YIrYwZzwKs%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"0bfcb64fb5c831770b034b6ad1638edf\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://www.railscarma.com/blog/20-best-ruby-testing-frameworks/\",\"title\":\"20 Best Ruby Testing Frameworks for 2026 - RailsCarma\",\"url\":\"https://www.railscarma.com/blog/20-best-ruby-testing-frameworks/\",\"author\":\"Nikhil\",\"text\":\"20 Best Ruby Testing Frameworks for 2025 - RailsCarma\\n[Skip to content] \\n[![RailsCarma &#8211; Ruby on Rails Development Company specializing in Offshore Development]] \\nMain Menu\\n![20 Best Ruby Testing Frameworks for 2025] \\n# 20 Best Ruby Testing Frameworks for 2025\\n[Leave a Comment] /[Blogs] / By[Nikhil] \\nTesting is a crucial aspect of any software development process, ensuring that the application is reliable, robust, and performs as expected. Ruby, with its clean syntax and developer-friendly environment, offers a variety of testing frameworks to support both beginners and seasoned developers. In 2025, these frameworks have evolved to meet the demands of modern web development, particularly with[Ruby on Rails applications].\\n## **What are Ruby Testing Frameworks?**\\n**Ruby Testing Frameworks**are tools and libraries that facilitate writing, organizing, and running tests in Ruby-based applications. These frameworks\",\"summary\":\"The article \\\"20 Best Ruby Testing Frameworks for 2025\\\" on RailsCarma discusses essential Ruby testing frameworks that have evolved to support modern web development, particularly for Ruby on Rails applications. It highlights the importance of testing in software development and categorizes frameworks based on their testing capabilities, such as unit testing (e.g., Minitest, RSpec), integration testing (e.g., RSpec with Capybara), and acceptance testing (e.g., Cucumber). The article also provides guidance on selecting the right framework by considering the type of testing needed, the framework's popularity, and the learning curve for developers. Overall, it serves as a comprehensive resource for developers looking to enhance their testing strategies in Ruby.\",\"image\":\"https://www.railscarma.com/wp-content/uploads/2024/12/20-Best-Ruby-Testing-Frameworks-for-2025.png\",\"favicon\":\"https://www.railscarma.com/wp-content/uploads/2020/08/cropped-railscarma_logo-1-32x32.png\"},{\"id\":\"https://www.geeksforgeeks.org/blogs/top-ruby-testing-frameworks/\",\"title\":\"Top 7 Ruby Testing Frameworks in 2025 - GeeksforGeeks\",\"url\":\"https://www.geeksforgeeks.org/blogs/top-ruby-testing-frameworks/\",\"publishedDate\":\"2025-07-23T00:00:00.000Z\",\"author\":null,\"text\":\"Top 7 Ruby Testing Frameworks in 2025 - GeeksforGeeks\\n[\\n![geeksforgeeks] \\n] \\n**\\n* Courses\\n**\\n* Tutorials\\n**\\n* Interview Prep\\n**\\n**\\n* [DSA] \\n* [Practice Problems] \\n* [C] \\n* [C++] \\n* [Java] \\n* [Python] \\n* [JavaScript] \\n* [Data Science] \\n* [Machine Learning] \\n* [Courses] \\n* [Linux] \\n* [DevOps] \\n# Top 7 Ruby Testing Frameworks in 2025\\nLast Updated :23 Jul, 2025\\n* * * Quality assurance continues to remain one of the most important props in this rapidity-driven industry of software development. Ruby, in this aspect, has evolved as a powerful web language that presents an exceptional pool of varied options with Ruby on Rails testing frameworks, catering to the diverse demands and expectations of a developer. These frameworks work collectively by streamlining the whole process of testing, helping automate repetitive tasks, and ultimately enhancing application reliability.\",\"summary\":\"The article \\\"Top 7 Ruby Testing Frameworks in 2025\\\" from GeeksforGeeks provides an overview of essential Ruby testing frameworks that enhance software development through improved quality assurance. It highlights the importance of these frameworks in organizing tests, utilizing assertions to catch bugs early, enabling mocking for isolated testing, and employing test runners for efficient execution. The article outlines the strengths and ideal use cases for each framework, making it a valuable resource for both novice and experienced developers looking to optimize their testing processes in Ruby.\",\"image\":\"https://media.geeksforgeeks.org/wp-content/uploads/20240524191950/Ruby-Testing-Frameworks.webp\",\"favicon\":\"https://media.geeksforgeeks.org/wp-content/uploads/gfg_200X200-100x100.png\"}],\"searchTime\":7295.5,\"costDollars\":{\"total\":0.009,\"search\":{\"neural\":0.005},\"contents\":{\"text\":0.002,\"summary\":0.002}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:58 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

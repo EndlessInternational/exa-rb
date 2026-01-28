@@ -1,0 +1,135 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/contents",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"highlights\":{\"numSentences\":3,\"query\":\"programming language features\"},\"urls\":[\"https://www.ruby-lang.org/en/\",\"https://rubygems.org/\"]}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:50 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "50"
+          ],
+          "x-ratelimit-remaining": [
+            "49"
+          ],
+          "x-ratelimit-reset": [
+            "1769573272"
+          ],
+          "ratelimit-policy": [
+            "2000;w=1"
+          ],
+          "ratelimit-limit": [
+            "2000"
+          ],
+          "ratelimit-remaining": [
+            "1986"
+          ],
+          "ratelimit-reset": [
+            "1"
+          ],
+          "etag": [
+            "W/\"a0c-IFAsQzFi/gHrvGGYKpDDS0qP71s\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=R%2F%2FsBznNvTIyO6%2F6bLe2dOZVOVXVHbrhnvCi7vl1kddrcHWjaQoyW0%2BlsZGQnyRucXoo2POxesDgS790wrVp%2FjVAQJUPA%2Fj6rw%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"debf452514e8f3ec433d8712d10a630d\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":\"\",\"highlights\":[\"Ruby's expressive syntax allows you to write complex logic concisely.\\nBy leveraging powerful features like metaprogramming and blocks, you can reduce repetition and focus on solving core problems.\\nWith rich testing frameworks, you can maintain quality while achieving rapid development cycles.\\n“Ruby turns ideas into code fast.\",\"By eliminating complex symbols and verbose constructs, Ruby's design philosophy allows you to express what you want directly.\\nWith minimal boilerplate and high readability, it's friendly to beginners and maintainable for experienced developers.\\n“Ruby is just the most beautiful programming language I have ever seen.\",\"Rich gems support all kinds of development.\\nMature tooling ready to use.\\nRuby has a vast collection of libraries called gems, supporting everything from web development to data processing.\\nWith mature frameworks like Rails and comprehensive toolchains, you can combine excellent existing resources\",\"My wish to \\\"make programmers happy\\\" has been realized in ways I could never have achieved alone.\\nYukihiro \\\"Matz\\\" Matsumoto\\nCreator of Ruby\\n### Simple\\n \\nEasy to write, easy to read.\\nNatural syntax like spoken language.\\nRuby has a simple and intuitive syntax that reads like natural language.\",\"Ruby \\nA Programmer's Best Friend\\nSince1995\\nRuby\\nLatest Version:4.0.1 \\n Download \\n```\\n`# Output \\\"I love Ruby\\\"say=\\\"I love Ruby\\\"putssay# Output \\\"I \\\\*LOVE\\\\* RUBY\\\"say=say.sub(\\\"love\\\",\\\"\\\\*love\\\\*\\\")putssay.upcase# Output \\\"I \\\\*love\\\\* Ruby\\\"# five times5.times{putssay}`\\n```\\n TRY! \\n```\"],\"highlightScores\":[0.1044921875,0.07373046875,0.07373046875,0.0167236328125,-0.0064697265625],\"image\":\"https://www.ruby-lang.org/images/og-image.png\"},{\"id\":\"https://rubygems.org/\",\"title\":\"Find, install, and publish RubyGems.\",\"url\":\"https://rubygems.org/\",\"author\":\"\",\"highlights\":[\"RubyGems.org | your community gem host\\n ⬢RubyGems Navigation menu \\n# Find, install, and publish RubyGems.\\n* Search Gems… Advanced Search \\n## 235,883,309,301\\ndownloads & counting\\n Install RubyGems \\n Status Uptime\"],\"highlightScores\":[-0.216796875],\"image\":\"\"}],\"statuses\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"status\":\"success\",\"source\":\"cached\"},{\"id\":\"https://rubygems.org/\",\"status\":\"success\",\"source\":\"cached\"}],\"costDollars\":{\"total\":0.002,\"contents\":{\"highlights\":0.002}},\"searchTime\":54.45441000163555}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:50 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

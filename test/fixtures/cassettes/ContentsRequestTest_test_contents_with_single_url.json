@@ -1,0 +1,135 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/contents",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"urls\":[\"https://www.ruby-lang.org/en/\"]}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:44 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "50"
+          ],
+          "x-ratelimit-remaining": [
+            "48"
+          ],
+          "x-ratelimit-reset": [
+            "1769573266"
+          ],
+          "ratelimit-policy": [
+            "2000;w=1"
+          ],
+          "ratelimit-limit": [
+            "2000"
+          ],
+          "ratelimit-remaining": [
+            "1965"
+          ],
+          "ratelimit-reset": [
+            "1"
+          ],
+          "etag": [
+            "W/\"1d7e-Gld0SIdmx2DlWg5wqN7lkdX4lj8\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=si%2Fzvgn8WHYGZYNMwSDWzFwOEcQwBLDyWZ0UUtHK2TlaHKnyvFchfwl5qdqULS3CXRoeOCvoRDfr16sjte9fT1VyM2vxJRLAIg%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"796567b6f0895002dfcd60acc2ec07db\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":\"\",\"text\":\"Ruby Programming Language\\n[![Ruby] Ruby] \\nEnglish(en)\\n[Български(bg)] [Deutsch(de)] [English(en)] [Español(es)] [Français(fr)] [Indonesia(id)] [Italiano(it)] [日本語(ja)] [한국어(ko)] [polski(pl)] [Português(pt)] [Русский(ru)] [Türkçe(tr)] [Українська(uk)] [Tiếng Việt(vi)] [简体中文(zh\\\\_cn)] [繁體中文(zh\\\\_tw)] \\n![Loading...] \\n0%\\n![]![] \\n![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![]![] \\n![Ruby] \\nA Programmer's Best Friend\\nSince1995\\nRuby\\nLatest Version:4.0.1![] \\n[Download] \\n```\\n`# Output \\\"I love Ruby\\\"say=\\\"I love Ruby\\\"putssay# Output \\\"I \\\\*LOVE\\\\* RUBY\\\"say=say.sub(\\\"love\\\",\\\"\\\\*love\\\\*\\\")putssay.upcase# Output \\\"I \\\\*love\\\\* Ruby\\\"# five times5.times{putssay}`\\n```\\n[TRY!] \\n```\\n`# Ruby knows what you# mean, even if you# want to do math on# an entire Arraycities=%w[ London\\nOslo\\nParis\\nAmsterdam\\nBerlin ]visited=%w[Berlin Oslo]puts\\\"I still need \\\"+\\\"to visit the \\\"+\\\"following cities:\\\",cities-visited`\\n```\\n[TRY!] \\n```\\n`# The Greeter classclassGreeterdefinitialize(name)@name=name.capitalizeenddefsaluteputs\\\"Hello#{@name}!\\\"endend# Create a new objectg=Greeter.new(\\\"world\\\")# Output \\\"Hello World!\\\"g.salute`\\n```\\n[TRY!] \\nWant to learn more or try Ruby?[Try Ruby] \\n## Why Ruby?\\nWhy do programmers around the world love Ruby? What makes it**fun**?\\n### Ecosystem\\n![] \\nRich gems support all kinds of development.\\nMature tooling ready to use.\\nRuby has a vast collection of libraries called gems, supporting everything from web development to data processing.\\nWith mature frameworks like Rails and comprehensive toolchains, you can combine excellent existing resources\\nto build high-quality applications quickly without reinventing the wheel.\\n&#8220;When I released Ruby to the world, I never imagined such a rich ecosystem would grow from it.\\nOver 200,000 gems, Ruby on Rails, RSpec, Bundler—it was the community that created and nurtured all of these.\\nMy wish to \\\"make programmers happy\\\" has been realized in ways I could never have achieved alone.\\nYukihiro \\\"Matz\\\" Matsumoto\\nCreator of Ruby\\n### Simple\\n![] \\nEasy to write, easy to read.\\nNatural syntax like spoken language.\\nRuby has a simple and intuitive syntax that reads like natural language.\\nBy eliminating complex symbols and verbose constructs, Ruby's design philosophy allows you to express what you want directly.\\nWith minimal boilerplate and high readability, it's friendly to beginners and maintainable for experienced developers.\\n&#8220;Ruby is just the most beautiful programming language I have ever seen.\\nAnd I pay a fair amount of attention to new programming languages that are coming up,\\nnew environments, new frameworks, and I've still yet to see anything that meets or beats Ruby in its pureness of its design.\\nDavid Heinemeier Hansson\\nCreator of Ruby on Rails\\n### Productivity\\n![] \\nDo more with less code.\\nIntuitive syntax accelerates development.\\nRuby's expressive syntax allows you to write complex logic concisely.\\nBy leveraging powerful features like metaprogramming and blocks, you can reduce repetition and focus on solving core problems.\\nWith rich testing frameworks, you can maintain quality while achieving rapid development cycles.\\n&#8220;Ruby turns ideas into code fast.\\nIts simplicity keeps me focused; its expressiveness lets me write the way I think.\\nIt feels like the language gets out of the way, leaving just me and the problem.\\nWith great tools and libraries, ideas quickly become running, elegant, code.\\nDave Thomas\\nAuthor of \\\"The Pragmatic Programmer\\\"\\n### Community\\n![] \\nDevelopers worldwide support each other.\\nA warm, active community.\\nThe Ruby community embraces the culture of \\\"Matz is nice and so we are nice (MINASWAN),\\\"\\nwelcoming everyone from beginners to experts. Conferences and meetups around the world foster knowledge sharing and connections.\\nIt's a warm, sustainable community where people help each other and grow together.\\n&#8220;The Ruby community is filled with talent and creativity, developers attracted to Ruby's elegant syntax who program for the joy of it.\\nIt's a vibrant, welcoming community willing to share this love of programming with everyone.\\nThis spirit of warmth and collaboration is hands down Ruby's greatest asset.\\nAmanda Perino\\nExecutive Director of Rails Foundation\\n## [Join the Community] \\nPeople who engage with Ruby beyond being just users are called Rubyists.\\nRubyists who love Ruby are all nice #rubyfriends. Community activities are thriving and fun.\\nThe universal motto is \\\"MINASWAN\\\" —Matz is nice and so we are nice\\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n![Ruby Community] \\n* [Learn more about the community] \\n* [Upcoming international conferences] \\n## [News] \\n### [Ruby 3.2.10 Released] \\nRuby 3.2.10 has been released.\\n[Continue Reading...] \\nPosted by**hsbt**on 14 Jan 2026\\n### [Ruby 4.0.1 Released] \\nRuby 4.0.1 has been released.\\n[Continue Reading...] \\nPosted by**k0kubun**on 13 Jan 2026\\n### [Ruby 4.0.0 Released] \\nWe are pleased to announce the release of Ruby 4.0.0.\\nRuby 4.0 introduces “Ruby Box” and “ZJIT”, and adds many improvements.\\n[Continue Reading...] \\nPosted by**naruse**on 25 Dec 2025\\n### [A New Look for Ruby's Documentation] \\nFollowing the ruby-lang.org redesign, we have more news to celebrate Ruby’s 30th anniversary: docs.ruby-lang.org has a completely new look with Aliki—RDoc’s new default theme.\\n[Continue Reading...] \\nPosted by**Stan Lo**on 23 Dec 2025\\n[Read more news] \\n## [Security] \\n### [CVE-2025-61594: URI Credential Leakage Bypass previous fixes] \\nPosted by**hsbt**on 7 Oct 2025\\n### [CVE-2025-58767: DoS vulnerability in REXML] \\nPosted by**naitoh**on 18 Sep 2025\\n### [CVE-2025-24294: Possible Denial of Service in resolv gem] \\nPosted by**mame**on 8 Jul 2025\\n### [CVE-2025-43857: DoS vulnerability in net-imap] \\nPosted by**nevans**on 28 Apr 2025\\n### [Security advisories: CVE-2025-27219, CVE-2025-27220 and CVE-2025-27221] \\nPosted by**hsbt**on 26 Feb 2025\\n### [CVE-2025-25186: DoS vulnerability in net-imap] \\nPosted by**nevans**on 10 Feb 2025\\n[Read more security]\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\"}],\"statuses\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"status\":\"success\",\"source\":\"cached\"}],\"costDollars\":{\"total\":0.001,\"contents\":{\"text\":0.001}},\"searchTime\":9.19157399982214}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:44 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

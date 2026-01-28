@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"query\":\"ruby programming\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:59 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "422"
+          ],
+          "x-ratelimit-reset": [
+            "1769573280"
+          ],
+          "etag": [
+            "W/\"8c2-NOrR0ayzN/2X/iM7/kjPY/h1oyA\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wGmEPMeFPRJUM2eCchWGLkIe7MYeoBUC%2B%2F4D5qWBrxiocBxe%2BldyGdgw9W5QXmDXramL%2F8tNdkBegHFuU6CsNNjnTmT2Ulo%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"b3f3d195e61f8ab2e7cc59647e0a76ff\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":null},{\"id\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"title\":\"Ruby (programming language) - Wikipedia\",\"url\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"author\":null},{\"id\":\"https://www.amazon.com/Ruby-Programming-Language-Everything-Need/dp/0596516177\",\"title\":\"The Ruby Programming Language: Everything You Need to Know\",\"url\":\"https://www.amazon.com/Ruby-Programming-Language-Everything-Need/dp/0596516177\",\"author\":null},{\"id\":\"https://ruby-doc.org/docs/ruby-doc-bundle/ProgrammingRuby/index.html\",\"title\":\"\\\"Programming Ruby\\\" by Andrew Hunt and Dave Thomas\",\"url\":\"https://ruby-doc.org/docs/ruby-doc-bundle/ProgrammingRuby/index.html\",\"author\":null},{\"id\":\"https://pragprog.com/titles/ruby5/programming-ruby-3-3-5th-edition/\",\"title\":\"Programming Ruby 3.3 (5th Edition) - Pragmatic Bookshelf\",\"url\":\"https://pragprog.com/titles/ruby5/programming-ruby-3-3-5th-edition/\",\"author\":null},{\"id\":\"https://www.geeksforgeeks.org/ruby/ruby-programming-language/\",\"title\":\"Ruby Programming Language - GeeksforGeeks\",\"url\":\"https://www.geeksforgeeks.org/ruby/ruby-programming-language/\",\"publishedDate\":\"2025-09-04T00:00:00.000Z\",\"author\":null},{\"id\":\"https://docs.ruby-lang.org/en\",\"title\":\"Documentation for Ruby\",\"url\":\"https://docs.ruby-lang.org/en\",\"publishedDate\":\"2025-04-01T00:00:00.000Z\",\"author\":\"\"},{\"id\":\"https://www.codecademy.com/articles/language/ruby\",\"title\":\"Ruby articles\",\"url\":\"https://www.codecademy.com/articles/language/ruby\",\"publishedDate\":\"2017-11-10T00:00:00.000Z\",\"author\":\"\"},{\"id\":\"https://www.ruby-lang.org/en/documentation/quickstart/\",\"title\":\"Ruby in Twenty Minutes\",\"url\":\"https://www.ruby-lang.org/en/documentation/quickstart/\",\"author\":\"\"},{\"id\":\"https://www.learnenough.com/ruby?srsltid=AfmBOorDMXS8Vc1uTTcEOFv6aa4cHvUsRrEseq9Jp4RqQJkul5pH78R1\",\"title\":\"Learn Enough Ruby to Be Dangerous\",\"url\":\"https://www.learnenough.com/ruby\",\"publishedDate\":\"2018-12-07T00:00:00.000Z\",\"author\":\"\"}],\"searchTime\":690.2,\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:59 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

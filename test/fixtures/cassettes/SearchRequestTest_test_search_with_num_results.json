@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":5,\"query\":\"ruby web frameworks\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:01 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "432"
+          ],
+          "x-ratelimit-reset": [
+            "1769573282"
+          ],
+          "etag": [
+            "W/\"525-VaTcoGMF2fJGvKVUyk9lAwTeBT4\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Grns2H3WWuXx2FsShdTBDcskhsV1z%2B%2BWbT7FQUkyhba2Pf%2BqIxyu17y1f3YbtkHprimASq7lucO%2Bbtt3yDTIDY6x21h8UImoSQ%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"cb227a5b0a11c305574a572c3296b0df\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://www.ruby-toolbox.com/categories/web_app_frameworks\",\"title\":\"Category: Web App Frameworks - The Ruby Toolbox\",\"url\":\"https://www.ruby-toolbox.com/categories/web_app_frameworks\",\"author\":null},{\"id\":\"https://www.testmu.ai/blog/best-ruby-frameworks/\",\"title\":\"16 Best Ruby Frameworks For Web Development [2025] - LambdaTest\",\"url\":\"https://www.testmu.ai/blog/best-ruby-frameworks/\",\"author\":null},{\"id\":\"https://www.reddit.com/r/ruby/comments/16j7r1w/web_frameworks_actively_maintained_in_2023/\",\"title\":\"Web Frameworks actively maintained in 2023? : r/ruby - Reddit\",\"url\":\"https://www.reddit.com/r/ruby/comments/16j7r1w/web_frameworks_actively_maintained_in_2023/\",\"publishedDate\":\"2023-09-15T00:00:00.000Z\",\"author\":null},{\"id\":\"https://forum.devtalk.com/t/brut-a-new-web-framework-for-ruby/206144\",\"title\":\"Brut: A New Web Framework for Ruby - Devtalk\",\"url\":\"https://forum.devtalk.com/t/brut-a-new-web-framework-for-ruby/206144\",\"publishedDate\":\"2025-07-09T00:00:00.000Z\",\"author\":null},{\"id\":\"https://hanamirb.org/\",\"title\":\"Hanami | A flexible framework for maintainable Ruby apps\",\"url\":\"https://hanamirb.org/\",\"author\":\"Tim Riley\"}],\"searchTime\":755,\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:01 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

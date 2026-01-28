@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/answer",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"query\":\"What is the Ruby programming language?\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:48 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "427"
+          ],
+          "x-ratelimit-reset": [
+            "1769573325"
+          ],
+          "etag": [
+            "W/\"d41-vQuHTOsWB5PyCVuAMnCUEraqiug\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mkLQVqIEKpSfieGJ8ot%2BpB4KCVGb9XPeftbskr7NQWdGJvwiSuxE3K4RqeIvQ%2BZw169WSdGUzONppZfoZP5%2F7VJPXm8YxUs%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"e5f3c24904b69151cd145a87f764a67d\",\"answer\":\"Ruby is a simple yet powerful object-oriented programming language created by Yukihiro Matsumoto, commonly known as \\\"Matz\\\" ([Wikipedia](https://en.wikipedia.org/wiki/Ruby_(programming_language)), [Ruby Official](https://www.ruby-lang.org/en/about)). It was designed to be natural and easy to read, blending features from languages like Perl, Smalltalk, Eiffel, Ada, and Lisp to achieve a balance between functional and imperative programming styles ([Ruby Official](https://www.ruby-lang.org/en/about)). Since its release in 1995, Ruby has gained a dedicated community of developers who appreciate its elegant syntax and practicality.\\n\\nRuby is used in various applications, most notably in web development with frameworks like Ruby on Rails, as well as in data analysis, automation, and scripting tasks ([Oracle](https://www.oracle.com/developer/what-is-ruby-for-developers)). Its design emphasizes simplicity and productivity, making it accessible for beginners while offering advanced features for experienced programmers ([Ruby Documentation](https://docs.ruby-lang.org/en)). Overall, Ruby's focus on readability and developer happiness has contributed to its popularity and ongoing relevance in the programming world.\",\"citations\":[{\"id\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"title\":\"Ruby (programming language)\",\"url\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"publishedDate\":\"2001-10-17T00:00:00.000Z\",\"image\":\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/1280px-Ruby_logo.svg.png\",\"favicon\":\"https://en.wikipedia.org/static/apple-touch/wikipedia.png\"},{\"id\":\"https://ruby-lang.org/en/about\",\"title\":\"About Ruby | Ruby\",\"url\":\"https://www.ruby-lang.org/en/about\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://docs.ruby-lang.org\",\"title\":\"Ruby Programming Language Documentation\",\"url\":\"https://docs.ruby-lang.org/en\",\"publishedDate\":\"2025-04-01T00:00:00.000Z\"},{\"id\":\"https://oracle.com/developer/what-is-ruby-for-developers\",\"title\":\"What is Ruby?\",\"url\":\"https://www.oracle.com/developer/what-is-ruby-for-developers\",\"publishedDate\":\"2024-06-10T00:00:00.000Z\",\"image\":\"https://www.oracle.com/asset/web/i/flg-us.svg\",\"favicon\":\"https://www.oracle.com/asset/web/favicons/favicon-32.png\"},{\"id\":\"https://ruby-lang.org/en/documentation\",\"title\":\"Documentation\",\"url\":\"https://www.ruby-lang.org/en/documentation\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://ruby-lang.org/en/documentation/faq/1\",\"title\":\"Official Ruby FAQ\",\"url\":\"https://www.ruby-lang.org/en/documentation/faq/1\",\"publishedDate\":\"1999-06-11T00:00:00.000Z\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://ruby-lang.org/en/documentation/quickstart\",\"title\":\"Ruby in Twenty Minutes\",\"url\":\"https://www.ruby-lang.org/en/documentation/quickstart\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://ruby-lang.org/en/documentation/faq\",\"title\":\"Official Ruby FAQ\",\"url\":\"https://www.ruby-lang.org/en/documentation/faq\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"}],\"costDollars\":{\"total\":0.005}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:48 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

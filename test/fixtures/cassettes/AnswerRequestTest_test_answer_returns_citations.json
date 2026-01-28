@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/answer",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"query\":\"What is the Ruby programming language?\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:27 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "435"
+          ],
+          "x-ratelimit-reset": [
+            "1769573306"
+          ],
+          "etag": [
+            "W/\"c38-UcobLJ1j+aV640FdKNeqZwSAwb4\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mmQQi6ucpN8H13XIzdt76pmoGdnko%2Fj91tVVN1lZ7KgQn%2FVZd4fyCFaR0Ewn2dPY21Mk1MenaCNWDQNYqYjUnFxtN8UuxqJ0Zg%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"e52a9266cc33023a04bd7c5ba80078c1\",\"answer\":\"Ruby is a simple yet powerful object-oriented programming language created by Yukihiro Matsumoto, also known as \\\"Matz.\\\" It was designed to be natural and expressive, blending elements from languages like Perl, Smalltalk, Eiffel, Ada, and Lisp to achieve a balance between functional and imperative programming styles ([Ruby](https://www.ruby-lang.org/en/about)). Ruby's philosophy emphasizes readability and elegance, making it popular among developers for its ease of use and expressive syntax.\\n\\nSince its release in 1995, Ruby has gained a dedicated global community of programmers and is widely used in web development, automation, and data processing. Its versatility is supported by a rich ecosystem of libraries and frameworks, notably Ruby on Rails, which has contributed significantly to its popularity ([Wikipedia](https://en.wikipedia.org/wiki/Ruby_(programming_language))). Ruby's design aims to mirror natural language and human thought processes, fostering an intuitive coding experience while maintaining the capacity for complex applications ([Ruby FAQ](https://www.ruby-lang.org/en/documentation/faq/1)).\",\"citations\":[{\"id\":\"https://ruby-lang.org/en/about\",\"title\":\"About Ruby | Ruby\",\"url\":\"https://www.ruby-lang.org/en/about\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://ruby-lang.org/en/documentation\",\"title\":\"Documentation\",\"url\":\"https://www.ruby-lang.org/en/documentation\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://ruby-lang.org/en/documentation/faq/1\",\"title\":\"Official Ruby FAQ\",\"url\":\"https://www.ruby-lang.org/en/documentation/faq/1\",\"publishedDate\":\"1999-06-11T00:00:00.000Z\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://ruby-lang.org/en/documentation/faq\",\"title\":\"Official Ruby FAQ\",\"url\":\"https://www.ruby-lang.org/en/documentation/faq\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"title\":\"Ruby (programming language)\",\"url\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"publishedDate\":\"2001-10-17T00:00:00.000Z\",\"image\":\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/1280px-Ruby_logo.svg.png\",\"favicon\":\"https://en.wikipedia.org/static/apple-touch/wikipedia.png\"},{\"id\":\"https://docs.ruby-lang.org\",\"title\":\"Ruby Programming Language Documentation\",\"url\":\"https://docs.ruby-lang.org/en\",\"publishedDate\":\"2025-04-01T00:00:00.000Z\"},{\"id\":\"https://ruby-lang.org/en/documentation/quickstart\",\"title\":\"Ruby in Twenty Minutes\",\"url\":\"https://www.ruby-lang.org/en/documentation/quickstart\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://docs.ruby-lang.org/en/master\",\"title\":\"Ruby Documentation\",\"url\":\"https://docs.ruby-lang.org/en/master\",\"publishedDate\":\"2014-02-06T00:00:00.000Z\"}],\"costDollars\":{\"total\":0.005}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:27 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

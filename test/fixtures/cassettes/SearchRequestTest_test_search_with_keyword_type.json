@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"type\":\"keyword\",\"numResults\":3,\"query\":\"ruby gem development\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:03 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "5"
+          ],
+          "x-ratelimit-remaining": [
+            "4"
+          ],
+          "x-ratelimit-reset": [
+            "1769573284"
+          ],
+          "etag": [
+            "W/\"36b-HBDTZfc05WCNEu9erAuVfJTUX7E\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1EfGny1rg0%2FSrjevIJDMunrd3K4qiCNTbLNtjrl5%2FGjpXgkoVY3iPfo9XyG%2FjUTfKn%2BLAkQrgvJT29WqkA8835p0Pczi60yaOw%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"87a1cec96fc10bfd28115f80986cb7bf\",\"resolvedSearchType\":\"keyword\",\"results\":[{\"id\":\"https://guides.rubygems.org/make-your-own-gem/\",\"title\":\"Make your own gem - RubyGems Guides\",\"url\":\"https://guides.rubygems.org/make-your-own-gem/\",\"author\":null},{\"id\":\"https://www.honeybadger.io/blog/create-ruby-gem/\",\"title\":\"A step-by-step guide to building a Ruby gem from scratch\",\"url\":\"https://www.honeybadger.io/blog/create-ruby-gem/\",\"publishedDate\":\"2023-08-28T00:00:00.000Z\",\"author\":null},{\"id\":\"https://www.activestate.com/blog/simplifying-cross-platform-ruby-gem-development/\",\"title\":\"Simplifying Cross-Platform Ruby Gem Development\",\"url\":\"https://www.activestate.com/blog/simplifying-cross-platform-ruby-gem-development/\",\"publishedDate\":\"2022-12-21T00:00:00.000Z\",\"author\":null}],\"searchTime\":975.8,\"costDollars\":{\"total\":0.0025,\"search\":{\"keyword\":0.0025}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:03 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":5,\"includeDomains\":[\"github.com\"],\"query\":\"ruby\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:12 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "412"
+          ],
+          "x-ratelimit-reset": [
+            "1769573292"
+          ],
+          "etag": [
+            "W/\"3fd-RwmQyTfoiWPHKPr8BSVUa5MKIZE\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nshFUXq0AGZmHsx%2FXgZ%2Bf11flYYRdyWC%2BWb82bbgOf9sbLt0bNKrK2UY%2BFUqFbgfEYO4sFWsIoi2kiGtdrYAuYjxawNXQ0Vsxg%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"0257bb8fa3b6a1cbaf3d021d578c82b6\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://github.com/ruby/ruby\",\"title\":\"The Ruby Programming Language\",\"url\":\"https://github.com/ruby/ruby\",\"author\":null},{\"id\":\"https://github.com/ruby\",\"title\":\"The Ruby Programming Language\",\"url\":\"https://github.com/ruby\",\"publishedDate\":\"2025-05-13T00:00:00.000Z\",\"author\":\"\"},{\"id\":\"https://github.com/ruby/ruby/releases\",\"title\":\"Releases · ruby/ruby\",\"url\":\"https://github.com/ruby/ruby/releases\",\"publishedDate\":\"2025-04-14T00:00:00.000Z\",\"author\":\"ruby\"},{\"id\":\"https://github.com/ruby/ruby/tags\",\"title\":\"Tags · ruby/ruby\",\"url\":\"https://github.com/ruby/ruby/tags\",\"publishedDate\":\"2025-05-14T00:00:00.000Z\",\"author\":\"ruby\"},{\"id\":\"https://github.com/ruby/ruby/releases/tag/v3_1_5\",\"title\":\"Release 3.1.5 · ruby/ruby\",\"url\":\"https://github.com/ruby/ruby/releases/tag/v3_1_5\",\"publishedDate\":\"2024-04-23T00:00:00.000Z\",\"author\":\"ruby\"}],\"searchTime\":782.5,\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:11 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

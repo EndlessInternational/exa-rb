@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"type\":\"neural\",\"numResults\":3,\"query\":\"best practices for API design\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:59 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "408"
+          ],
+          "x-ratelimit-reset": [
+            "1769573281"
+          ],
+          "etag": [
+            "W/\"3ad-W5j9J3rPpiaHfbYRPxeyNRw4b0I\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8MkVCTmovYDDk7R0aGHmxDDf5yFz0TqZrUdhwEj%2BfC0C61APIXCY5l%2Bqm9XrlI5Tju%2Bd9BNyoHCjI2nNmX5Lm10xCz9JAxZ52A%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"11210f51afc3b6ea93df5c5a5ec044c5\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://cloud.google.com/apis/design\",\"title\":\"API design guide\",\"url\":\"https://cloud.google.com/apis/design\",\"publishedDate\":\"2025-04-29T00:00:00.000Z\",\"author\":\"\",\"score\":0.43951770663261414},{\"id\":\"https://swagger.io/resources/articles/best-practices-in-api-design\",\"title\":\"Best Practices in API Design\",\"url\":\"https://swagger.io/resources/articles/best-practices-in-api-design\",\"publishedDate\":\"2010-01-12T00:00:00.000Z\",\"author\":\"\",\"score\":0.43438470363616943},{\"id\":\"https://swagger.io/blog/api-design/api-design-best-practices\",\"title\":\"Best Practices in API Design | Swagger\",\"url\":\"https://swagger.io/blog/api-design/api-design-best-practices\",\"publishedDate\":\"2016-10-10T00:00:00.000Z\",\"author\":\"Keshav Vasudevan October 10, 2016\",\"score\":0.4285365343093872}],\"searchTime\":86.9,\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:59 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

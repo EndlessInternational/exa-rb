@@ -1,0 +1,135 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/contents",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"highlights\":{\"numSentences\":2,\"highlightsPerUrl\":3},\"urls\":[\"https://www.ruby-lang.org/en/\",\"https://rubygems.org/\"]}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:44 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "50"
+          ],
+          "x-ratelimit-remaining": [
+            "49"
+          ],
+          "x-ratelimit-reset": [
+            "1769573266"
+          ],
+          "ratelimit-policy": [
+            "2000;w=1"
+          ],
+          "ratelimit-limit": [
+            "2000"
+          ],
+          "ratelimit-remaining": [
+            "1971"
+          ],
+          "ratelimit-reset": [
+            "1"
+          ],
+          "etag": [
+            "W/\"5a0-oF68QYT7Uda5C2er6rtWORs0BWw\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LSGZ7qs0P3jd2zBrsqm%2Brl0ITny7Dm%2F66%2BJvBYz%2BKx%2B5bSiA2rHHLzTfYLuyy9gys6l0lMZezEUgSOWsZupWa6UQkzLo3qYgEA%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"91d467249a1c59735c532eafdc7e9834\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":\"\",\"highlights\":[\">\",\"Want to learn more or try Ruby? Try Ruby \\n## Why Ruby?\\nWhy do programmers around the world love Ruby? What makes it**fun**?\\n### Ecosystem\\n \\nRich gems support all kinds of development.\\nMature tooling ready to use.\",\"Ruby has a vast collection of libraries called gems, supporting everything from web development to data processing.\\nWith mature frameworks like Rails and comprehensive toolchains, you can combine excellent existing resources\"],\"highlightScores\":[0.12060546875,0.0634765625,-0.0216064453125],\"image\":\"https://www.ruby-lang.org/images/og-image.png\"},{\"id\":\"https://rubygems.org/\",\"title\":\"Find, install, and publish RubyGems.\",\"url\":\"https://rubygems.org/\",\"author\":\"\",\"highlights\":[\"Install RubyGems \\n Status Uptime\",\"RubyGems.org | your community gem host\\n ⬢RubyGems Navigation menu \\n# Find, install, and publish RubyGems.\\n* Search Gems… Advanced Search \\n## 235,883,309,301\\ndownloads & counting\"],\"highlightScores\":[-0.1416015625,-0.31640625],\"image\":\"\"}],\"statuses\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"status\":\"success\",\"source\":\"cached\"},{\"id\":\"https://rubygems.org/\",\"status\":\"success\",\"source\":\"cached\"}],\"costDollars\":{\"total\":0.002,\"contents\":{\"highlights\":0.002}},\"searchTime\":66.37233399995603}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:44 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

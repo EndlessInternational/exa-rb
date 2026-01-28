@@ -1,0 +1,10 @@
+#!/usr/bin/env ruby
+
+require 'bundler/setup'
+require 'exa'
+
+# Set API key from environment if available
+Exa.api_key ENV[ 'EXA_API_KEY' ] if ENV[ 'EXA_API_KEY' ]
+
+require 'irb'
+IRB.start( __FILE__ )

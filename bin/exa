@@ -1,0 +1,164 @@
+#!/usr/bin/env ruby
+
+require 'exa'
+
+COMMANDS = %w[ search answer similar help ]
+
+def usage
+  puts "Usage: exa <command> [arguments]"
+  puts
+  puts "Commands:"
+  puts "  search <query>    Search the web and show results with summaries"
+  puts "  answer <question> Get an AI-generated answer with citations"
+  puts "  similar <url>     Find pages similar to a URL"
+  puts "  help              Show this help message"
+  puts
+  puts "Environment:"
+  puts "  EXA_API_KEY       Your Exa API key (required)"
+  puts
+  puts "Options:"
+  puts "  -n, --num <n>     Number of results (default: 5)"
+  puts
+  puts "Examples:"
+  puts "  exa search \"Ruby programming best practices\""
+  puts "  exa answer \"What is the Ruby programming language?\""
+  puts "  exa similar https://www.ruby-lang.org/en/"
+  puts "  exa search -n 10 \"machine learning tutorials\""
+end
+
+def check_api_key!
+  unless ENV[ 'EXA_API_KEY' ]
+    $stderr.puts "Error: An EXA_API_KEY environment variable is required."
+    exit 1
+  end
+  Exa.api_key ENV[ 'EXA_API_KEY' ]
+end
+
+def parse_options( args )
+  options = { num_results: 5 }
+
+  while args.first&.start_with?( '-' )
+    case args.shift
+    when '-n', '--num'
+      options[ :num_results ] = args.shift.to_i
+    end
+  end
+
+  options
+end
+
+def cmd_search( args )
+  options = parse_options( args )
+  query = args.join( ' ' )
+
+  if query.empty?
+    $stderr.puts "Error: search query required"
+    $stderr.puts "Usage: exa search <query>"
+    exit 1
+  end
+
+  check_api_key!
+
+  search_options = Exa::SearchOptions.build do
+    num_results options[ :num_results ]
+    contents do
+      summary { query 'Summarize in a single paragraph' }
+    end
+  end
+
+  response = Exa.search( query, search_options )
+
+  unless response.success?
+    $stderr.puts "Error: #{ response.result.error_description }"
+    exit 1
+  end
+
+  response.result.results.each_with_index do | result, index |
+    puts if index > 0
+    puts result.title
+    puts result.url
+    puts result.summary if result.summary
+  end
+end
+
+def cmd_answer( args )
+  options = parse_options( args )
+  question = args.join( ' ' )
+
+  if question.empty?
+    $stderr.puts "Error: question required"
+    $stderr.puts "Usage: exa answer <question>"
+    exit 1
+  end
+
+  check_api_key!
+
+  response = Exa.answer( question )
+
+  unless response.success?
+    $stderr.puts "Error: #{ response.result.error_description }"
+    exit 1
+  end
+
+  result = response.result
+  puts result.answer
+  puts
+  puts "Sources:"
+  result.citations.each do | citation |
+    puts "  #{ citation.title }"
+    puts "  #{ citation.url }"
+  end
+end
+
+def cmd_similar( args )
+  options = parse_options( args )
+  url = args.first
+
+  if url.nil? || url.empty?
+    $stderr.puts "Error: URL required"
+    $stderr.puts "Usage: exa similar <url>"
+    exit 1
+  end
+
+  check_api_key!
+
+  similar_options = Exa::FindSimilarOptions.build do
+    num_results options[ :num_results ]
+    exclude_source_domain true
+    contents do
+      summary { query 'Summarize in a single paragraph' }
+    end
+  end
+
+  response = Exa.find_similar( url, similar_options )
+
+  unless response.success?
+    $stderr.puts "Error: #{ response.result.error_description }"
+    exit 1
+  end
+
+  response.result.results.each_with_index do | result, index |
+    puts if index > 0
+    puts result.title
+    puts result.url
+    puts result.summary if result.summary
+  end
+end
+
+# Main
+command = ARGV.shift
+
+case command
+when 'search'
+  cmd_search( ARGV )
+when 'answer'
+  cmd_answer( ARGV )
+when 'similar'
+  cmd_similar( ARGV )
+when 'help', '-h', '--help', nil
+  usage
+else
+  $stderr.puts "Unknown command: #{ command }"
+  $stderr.puts "Run 'exa help' for usage"
+  exit 1
+end

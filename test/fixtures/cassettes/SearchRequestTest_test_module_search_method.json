@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/search",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":3,\"query\":\"ruby gems\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:00 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "397"
+          ],
+          "x-ratelimit-reset": [
+            "1769573281"
+          ],
+          "etag": [
+            "W/\"374-15z2sLoOktJxW+fU8gGVHM5/wIw\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=g%2BSgIx5A8lXvwOqr1A8VQMlPAzoIH5i6tfwygIN%2B4o0GO48m9BErxhh16F2vMw4zIqispUudowjG7%2BczfbvNhjUof%2FaWyGo%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"10ef2530a10be713f4a0728adc7ecf13\",\"resolvedSearchType\":\"neural\",\"results\":[{\"id\":\"https://rubygems.org/\",\"title\":\"RubyGems.org | your community gem host\",\"url\":\"https://rubygems.org/\",\"author\":null},{\"id\":\"https://betterstack.com/community/guides/scaling-ruby/ruby-gems-guide\",\"title\":\"Understanding Ruby Gems: How to Find, Install, and Use | Better Stack Community\",\"url\":\"https://betterstack.com/community/guides/scaling-ruby/ruby-gems-guide\",\"publishedDate\":\"2025-09-03T00:00:00.000Z\",\"author\":\"\"},{\"id\":\"https://rorwizards.org/rubygems-guide-for-faster-smarter-ruby-development/\",\"title\":\"RubyGems Guide for Faster, Smarter Ruby Development\",\"url\":\"https://rorwizards.org/rubygems-guide-for-faster-smarter-ruby-development/\",\"publishedDate\":\"2025-12-08T00:00:00.000Z\",\"author\":\"Leo Trieu\"}],\"searchTime\":765.9,\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}}}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:00 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

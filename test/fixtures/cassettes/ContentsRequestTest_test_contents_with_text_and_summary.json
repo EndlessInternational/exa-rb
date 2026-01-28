@@ -1,0 +1,135 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/contents",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"text\":{\"maxCharacters\":500},\"summary\":{\"query\":\"brief summary\"},\"urls\":[\"https://www.ruby-lang.org/en/\",\"https://rubygems.org/\"]}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:07:47 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "50"
+          ],
+          "x-ratelimit-remaining": [
+            "46"
+          ],
+          "x-ratelimit-reset": [
+            "1769573266"
+          ],
+          "ratelimit-policy": [
+            "2000;w=1"
+          ],
+          "ratelimit-limit": [
+            "2000"
+          ],
+          "ratelimit-remaining": [
+            "1998"
+          ],
+          "ratelimit-reset": [
+            "1"
+          ],
+          "etag": [
+            "W/\"916-AmKnJ1iOOSkPRLUQ1M/bMFSeI7s\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6iiR9jC6qVml2nAaHeNm5TAM5AInxbNlkbF6VZWBkzRFzmC2igTjFwBMXDQJPuhxnqXEOl96B9qc0OYtXbsdcU5%2B8X12MSizGA%3D%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"cbbde24394d3dfb391dd8d9dbf8f8375\",\"results\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"title\":\"Ruby Programming Language\",\"url\":\"https://www.ruby-lang.org/en/\",\"author\":null,\"text\":\"Ruby Programming Language\\n[![Ruby] Ruby] \\nEnglish(en)\\n[Български(bg)] [Deutsch(de)] [English(en)] [Español(es)] [Français(fr)] [Indonesia(id)] [Italiano(it)] [日本語(ja)] [한국어(ko)] [polski(pl)] [Português(pt)] [Русский(ru)] [Türkçe(tr)] [Українська(uk)] [Tiếng Việt(vi)] [简体中文(zh\\\\_cn)] [繁體中文(zh\\\\_tw)] \\n![Loading...] \\n0%\\n\",\"summary\":\"Ruby is a dynamic, open-source programming language known for its simplicity and productivity. Since its inception in 1995, it has gained popularity for its elegant syntax that allows developers to express ideas clearly and concisely. The latest version, Ruby 4.0.1, is available for download. The language supports various programming paradigms, including functional and object-oriented programming. Users can experiment with Ruby through an interactive online platform. For more information, visit the official Ruby website at [ruby-lang.org](https://www.ruby-lang.org/en).\",\"image\":\"https://www.ruby-lang.org/images/og-image.png\",\"favicon\":\"https://www.ruby-lang.org/favicon.ico\"},{\"id\":\"https://rubygems.org/\",\"title\":\"Find, install, and publish RubyGems.\",\"url\":\"https://rubygems.org/\",\"author\":null,\"text\":\"RubyGems.org | your community gem host\\n[⬢RubyGems] [Navigation menu] \\n# Find, install, and publish RubyGems.\\n* Search Gems&hellip;[Advanced Search] \\n## 235,727,351,515\\ndownloads &amp; counting\\n[Install RubyGems] \\n[Status] [Uptime]\",\"summary\":\"RubyGems.org is a community platform for finding, installing, and publishing RubyGems. It features a search function for gems, an advanced search option, and provides installation instructions. The site tracks downloads, boasting over 235 billion to date. For more information, users can check the status and uptime of the service.\",\"favicon\":\"http://rubygems.org/apple-touch-icons/apple-touch-icon.png\"}],\"statuses\":[{\"id\":\"https://www.ruby-lang.org/en/\",\"status\":\"success\",\"source\":\"cached\"},{\"id\":\"https://rubygems.org/\",\"status\":\"success\",\"source\":\"cached\"}],\"costDollars\":{\"total\":0.004,\"contents\":{\"text\":0.002,\"summary\":0.002}},\"searchTime\":2361.7932289987803}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:07:47 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}

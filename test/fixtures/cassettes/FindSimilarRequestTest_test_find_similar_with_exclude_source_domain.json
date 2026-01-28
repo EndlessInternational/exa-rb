@@ -1,0 +1,123 @@
+{
+  "http_interactions": [
+    {
+      "request": {
+        "method": "post",
+        "uri": "https://api.exa.ai/findSimilar",
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"numResults\":5,\"excludeSourceDomain\":true,\"url\":\"https://www.ruby-lang.org/en/\"}"
+        },
+        "headers": {
+          "User-Agent": [
+            "Faraday v2.14.0"
+          ],
+          "x-api-key": [
+            "<X-API-KEY>"
+          ],
+          "Content-Type": [
+            "application/json"
+          ]
+        }
+      },
+      "response": {
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Wed, 28 Jan 2026 04:08:18 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "content-security-policy": [
+            "frame-ancestors 'self'"
+          ],
+          "cross-origin-opener-policy": [
+            "same-origin"
+          ],
+          "cross-origin-resource-policy": [
+            "same-origin"
+          ],
+          "origin-agent-cluster": [
+            "?1"
+          ],
+          "referrer-policy": [
+            "no-referrer"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-dns-prefetch-control": [
+            "off"
+          ],
+          "x-download-options": [
+            "noopen"
+          ],
+          "x-frame-options": [
+            "DENY"
+          ],
+          "x-permitted-cross-domain-policies": [
+            "none"
+          ],
+          "x-xss-protection": [
+            "0"
+          ],
+          "vary": [
+            "Origin"
+          ],
+          "access-control-allow-credentials": [
+            "true"
+          ],
+          "x-ratelimit-limit": [
+            "450"
+          ],
+          "x-ratelimit-remaining": [
+            "423"
+          ],
+          "x-ratelimit-reset": [
+            "1769573299"
+          ],
+          "etag": [
+            "W/\"485-sPsnS4AKeYbka2A3F6xtiQEwGp4\""
+          ],
+          "cf-cache-status": [
+            "DYNAMIC"
+          ],
+          "nel": [
+            "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+          ],
+          "report-to": [
+            "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=k9deyVCQVAx0SloHRYjUbR%2FwcjWWJWsyDnRc2c1iqgrbFZ3auC75nQ8JJddXD73qGH38qVjaV7a01IZTfZP9VZtb5IahIEU%3D\"}]}"
+          ],
+          "content-encoding": [
+            "gzip"
+          ],
+          "server": [
+            "cloudflare"
+          ],
+          "cf-ray": [
+            "<CF-RAY>"
+          ]
+        },
+        "body": {
+          "encoding": "UTF-8",
+          "string": "{\"requestId\":\"4d7991d92254cd89fcf90327003e2fbd\",\"results\":[{\"id\":\"https://ruby-lang.info/\",\"title\":\"Ruby Lang\",\"url\":\"https://ruby-lang.info/\",\"publishedDate\":\"2024-01-01T00:00:00.000Z\",\"author\":null,\"score\":0.9263745546340942},{\"id\":\"https://ruby-lang.cn/\",\"title\":\"Ruby 编程语言 - Ruby 编程语言\",\"url\":\"https://ruby-lang.cn/\",\"publishedDate\":\"2024-12-25T00:00:00.000Z\",\"author\":null,\"score\":0.9180237054824829},{\"id\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"title\":\"Ruby (programming language)\",\"url\":\"https://en.wikipedia.org/wiki/Ruby_(programming_language)\",\"publishedDate\":\"2025-05-07T00:00:00.000Z\",\"author\":\"Contributors to Wikimedia projects\",\"score\":0.9082596898078918},{\"id\":\"https://ruby.typescripts.org/en\",\"title\":\"Ruby Programming Language\",\"url\":\"https://ruby.typescripts.org/en\",\"publishedDate\":\"2024-01-18T00:00:00.000Z\",\"author\":null,\"score\":0.9068872928619385},{\"id\":\"https://ruby.sourceforge.net/\",\"title\":\"The Ruby Language at SourceForge\",\"url\":\"https://ruby.sourceforge.net/\",\"author\":null,\"score\":0.9020867347717285}],\"costDollars\":{\"total\":0.005,\"search\":{\"neural\":0.005}},\"searchTime\":88.3683810000075}"
+        }
+      },
+      "recorded_at": "Wed, 28 Jan 2026 04:08:18 GMT"
+    }
+  ],
+  "recorded_with": "VCR 6.4.0"
+}
