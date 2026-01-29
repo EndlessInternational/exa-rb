@@ -33,6 +33,12 @@ module Exa
       subpages              Integer
       subpage_target        String, as: :subpageTarget
 
+      # extras
+      extras                do
+        links               Integer
+        image_links         Integer, as: :imageLinks
+      end
+
     end
 
     def self.build( options = nil, &block )

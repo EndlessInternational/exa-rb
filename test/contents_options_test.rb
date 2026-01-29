@@ -129,4 +129,47 @@ class ContentsOptionsTest < Minitest::Test
     assert_equal :fallback, options.to_h[ :livecrawl ]
   end
 
+  def test_build_with_extras_links
+    options = Exa::ContentsOptions.build do
+      extras do
+        links 5
+      end
+    end
+
+    assert_equal 5, options.to_h[ :extras ][ :links ]
+  end
+
+  def test_build_with_extras_image_links
+    options = Exa::ContentsOptions.build do
+      extras do
+        image_links 3
+      end
+    end
+
+    assert_equal 3, options.to_h[ :extras ][ :imageLinks ]
+  end
+
+  def test_build_with_extras_both_options
+    options = Exa::ContentsOptions.build do
+      extras do
+        links 10
+        image_links 5
+      end
+    end
+
+    extras = options.to_h[ :extras ]
+    assert_equal 10, extras[ :links ]
+    assert_equal 5, extras[ :imageLinks ]
+  end
+
+  def test_build_with_extras_hash
+    options = Exa::ContentsOptions.build( {
+      extras: { links: 8, image_links: 4 }
+    } )
+
+    extras = options.to_h[ :extras ]
+    assert_equal 8, extras[ :links ]
+    assert_equal 4, extras[ :imageLinks ]
+  end
+
 end
