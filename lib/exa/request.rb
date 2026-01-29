@@ -6,8 +6,9 @@ module Exa
     def initialize( connection: nil, api_key: nil )
       @connection = connection || Exa.connection
       @api_key = api_key || Exa.api_key
-      raise ArgumentError, "An 'api_key' is required unless configured using 'Exa.api_key'." \
-        unless @api_key
+      raise ArgumentError,
+            "The API key is required but was not provided; configure it using " \
+            "'Exa.api_key' or pass it directly." unless @api_key
     end
 
   protected

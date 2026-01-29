@@ -5,7 +5,9 @@ module Exa
 
     def initialize( status_code, attributes = nil )
       @error_type, @error_description = status_code_to_error( status_code )
-      @error_description = attributes[ :error ] if attributes&.respond_to?( :[] ) && attributes[ :error ]
+      if attributes&.respond_to?( :[] ) && attributes[ :error ]
+        @error_description = attributes[ :error ]
+      end
     end
 
   private
@@ -17,25 +19,27 @@ module Exa
           "The response was successful but it did not include a valid payload." ]
       when 400
         [ :invalid_request_error,
-          "Invalid request parameters, malformed JSON, or missing required fields." ]
+          "The request is invalid due to malformed parameters, malformed JSON, or " \
+          "missing required fields." ]
       when 401
         [ :authentication_error,
-          "Missing or invalid API key." ]
+          "The API key is missing or invalid." ]
       when 403
         [ :forbidden_error,
-          "Valid API key but insufficient permissions or rate limit exceeded." ]
+          "The API key is valid but has insufficient permissions or the rate limit " \
+          "has been exceeded." ]
       when 404
         [ :not_found_error,
           "The requested resource was not found." ]
       when 409
         [ :conflict_error,
-          "Resource already exists." ]
+          "The requested resource already exists." ]
       when 429
         [ :rate_limit_error,
-          "Rate limit exceeded." ]
+          "The rate limit has been exceeded." ]
       when 500..599
         [ :server_error,
-          "An error occurred on the Exa servers." ]
+          "The Exa server encountered an error while processing the request." ]
       else
         [ :unknown_error,
           "The Exa service returned an unexpected status code: '#{ status_code }'." ]
